@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Channel Hub",
+  "description": "A sleek, dark-themed dashboard to manage and organize your favorite YouTube channels with local persistence.",
+  "requestFramePermissions": []
+}
